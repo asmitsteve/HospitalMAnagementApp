@@ -1,2 +1,2 @@
-# BootcampAssignments
-combination of multipleassignment
+# HospitalMAnagementApp
+app to store the data 
